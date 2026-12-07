@@ -3,259 +3,265 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Shruti &amp; Arpit · Save the Date · 12 March 2027</title>
 <meta name="color-scheme" content="light">
+<title>Arpit &amp; Shruti · Wedding · 12 March 2027</title>
+<meta name="description" content="Arpit and Shruti are getting married on 12 March 2027 in Shimla. Join us.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Tenor+Sans&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --maroon: #4E1420;
-    --maroon-deep: #3A0E18;
-    --gold: #C39A4B;
-    --gold-soft: #E3C98F;
-    --ivory: #FBF4E6;
-    --ink: #3A0E18;
-    --muted: #7A5A55;
-    --serif: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
-    --sans: "Jost", "Helvetica Neue", Arial, sans-serif;
-    box-sizing: border-box;
-    padding-top: env(safe-area-inset-top, 0px);
-    padding-bottom: env(safe-area-inset-bottom, 0px);
-  }
-  html { scroll-padding-top: env(safe-area-inset-top, 0px); scroll-behavior: smooth; }
-  *, *::before, *::after { box-sizing: inherit; }
-  body { margin: 0; background: var(--maroon); color: var(--ivory); font-family: var(--serif); -webkit-font-smoothing: antialiased; }
-  a { color: inherit; }
-
-  .hero {
-    min-height: 100vh; min-height: 100svh;
-    display: flex; align-items: center; justify-content: center;
-    padding: 32px 20px;
-    background: radial-gradient(ellipse at 50% 0%, rgba(195,154,75,.16), transparent 60%), var(--maroon);
-  }
-  .arch {
-    position: relative; width: min(100%, 440px);
-    padding: 72px 28px 56px; text-align: center;
-    border: 1.5px solid var(--gold);
-    border-radius: 999px 999px 6px 6px;
-    outline: 1px solid rgba(195,154,75,.45); outline-offset: 8px;
-  }
-  .lotus { display: block; margin: 0 auto 18px; width: 54px; height: auto; }
-  .kicker { font-family: var(--sans); font-weight: 300; font-size: 14px; letter-spacing: .28em; color: var(--gold-soft); margin: 0 0 22px; }
-  h1 { margin: 0; font-weight: 500; font-size: clamp(50px, 14vw, 68px); line-height: .98; letter-spacing: .01em; }
-  h1 .amp { display: block; font-style: italic; font-weight: 400; font-size: .55em; color: var(--gold); margin: 4px 0; }
-  .rule { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 28px auto 22px; }
-  .rule::before, .rule::after { content: ""; height: 1px; width: 58px; background: var(--gold); opacity: .7; }
-  .date { font-size: 26px; font-weight: 500; letter-spacing: .06em; margin: 0; }
-  .day { font-family: var(--sans); font-weight: 300; font-size: 14px; letter-spacing: .2em; color: var(--gold-soft); margin: 8px 0 0; }
-  .place { font-style: italic; font-size: 22px; margin: 26px 0 0; line-height: 1.35; }
-  .place small { display: block; font-style: normal; font-family: var(--sans); font-weight: 300; font-size: 14px; letter-spacing: .12em; color: var(--gold-soft); margin-top: 4px; }
-  .tail { font-family: var(--sans); font-weight: 300; font-size: 14px; letter-spacing: .12em; color: var(--gold-soft); margin: 34px 0 0; }
-
-  .count { background: var(--maroon-deep); text-align: center; padding: 44px 20px; border-top: 1px solid rgba(195,154,75,.35); border-bottom: 1px solid rgba(195,154,75,.35); }
-  .count .n { font-size: 64px; font-weight: 500; line-height: 1; color: var(--gold-soft); }
-  .count .l { font-family: var(--sans); font-weight: 300; font-size: 14px; letter-spacing: .18em; margin-top: 10px; }
-
-  .paper { background: var(--ivory); color: var(--ink); padding: 64px 20px 72px; }
-  .wrap { max-width: 520px; margin: 0 auto; }
-  h2 { font-weight: 500; font-size: 34px; margin: 0 0 12px; text-align: center; }
-  .lead { text-align: center; font-size: 19px; line-height: 1.55; color: var(--muted); margin: 0 auto 30px; max-width: 420px; }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 56px; }
-  .btn { font-family: var(--sans); font-weight: 400; font-size: 15px; letter-spacing: .06em; padding: 13px 22px; border-radius: 999px; text-decoration: none; cursor: pointer; border: 1px solid var(--maroon); color: var(--maroon); background: transparent; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; }
-  .btn:hover { background: rgba(78,20,32,.07); }
-  .btn.primary { background: var(--maroon); color: var(--ivory); }
-  .btn.primary:hover { background: var(--maroon-deep); }
-  .btn:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-  .divider { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 auto 40px; }
-  .divider::before, .divider::after { content: ""; height: 1px; width: 70px; background: var(--gold); opacity: .6; }
-
-  form { display: grid; gap: 22px; }
-  label, legend { font-family: var(--sans); font-weight: 400; font-size: 14px; letter-spacing: .06em; color: var(--muted); display: block; margin-bottom: 8px; padding: 0; }
-  fieldset { border: 0; padding: 0; margin: 0; }
-  input[type=text], input[type=number], textarea { width: 100%; font: 400 19px var(--serif); color: var(--ink); background: #fff; border: 1px solid #D9C9A8; border-radius: 10px; padding: 12px 14px; }
-  textarea { min-height: 84px; resize: vertical; }
-  .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .choice { margin: 0; letter-spacing: 0; }
-  .choice input { position: absolute; opacity: 0; pointer-events: none; }
-  .choice span { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 54px; padding: 8px 10px; border: 1px solid #D9C9A8; border-radius: 10px; background: #fff; font: 500 18px var(--serif); color: var(--ink); cursor: pointer; line-height: 1.2; }
-  .choice input:checked + span { background: var(--maroon); color: var(--ivory); border-color: var(--maroon); }
-  .choice input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 2px; }
-  .send { display: grid; gap: 10px; margin-top: 4px; }
-  .note { font-family: var(--sans); font-weight: 300; font-size: 13px; line-height: 1.5; color: var(--muted); text-align: center; margin: 0; }
-  .status { min-height: 20px; text-align: center; font-family: var(--sans); font-size: 14px; color: var(--maroon); margin: 0; }
-  .status.err { color: #9B1C1C; }
-
-  footer { background: var(--maroon); text-align: center; padding: 44px 20px 52px; }
-  footer p { margin: 0; font-style: italic; font-size: 22px; }
-  footer small { display: block; margin-top: 10px; font-family: var(--sans); font-weight: 300; letter-spacing: .18em; font-size: 13px; color: var(--gold-soft); }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .arch { animation: rise .9s ease-out both; }
-    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-  }
+:root{
+  --maroon:#7f4343; --maroon-d:#663333; --cream:#fffdf9; --paper:#f8efe9; --ink:#2f2a2a; --rose:#c9a3a0;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Tenor Sans","Trebuchet MS",Arial,sans-serif;
+  --deva:"Tiro Devanagari Sanskrit","Noto Serif Devanagari",serif;
+  box-sizing:border-box;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;background:var(--maroon)}
+body{margin:0;background:var(--maroon);color:var(--ink);font-family:var(--serif);font-size:20px;line-height:1.6;
+  padding:max(14px,env(safe-area-inset-top)) 14px max(14px,env(safe-area-inset-bottom))}
+.card{max-width:720px;margin:0 auto 14px;background:var(--cream);position:relative;padding:56px 28px;text-align:center}
+.card::before{content:"";position:absolute;inset:12px;border:1px solid var(--maroon);pointer-events:none}
+.card::after{content:"";position:absolute;inset:17px;border:1px dotted var(--rose);pointer-events:none}
+.hero{min-height:calc(100svh - 28px);display:flex;flex-direction:column;justify-content:center;align-items:center}
+h1,h2,h3,p{margin:0}
+.spaced{font-family:var(--sans);letter-spacing:.32em;text-transform:uppercase;font-weight:400}
+.shloka{font-family:var(--deva);color:var(--maroon);font-size:clamp(17px,4.4vw,22px);line-height:1.7;margin:18px 0 30px}
+.names{font-family:var(--serif);font-weight:300;font-size:clamp(40px,11vw,76px);letter-spacing:.16em;line-height:1.1;color:var(--ink)}
+.names span{display:inline-block;font-size:.5em;letter-spacing:.1em;margin:0 .2em;color:var(--maroon)}
+.word{font-size:clamp(18px,4.6vw,26px);margin:26px 0 8px;color:var(--ink)}
+.date-box{margin:14px 0 6px;padding:10px 34px;border-top:1px solid var(--maroon);border-bottom:1px solid var(--maroon);
+  font-family:var(--sans);letter-spacing:.3em;font-size:clamp(16px,4.2vw,22px);color:var(--ink)}
+.sub{font-size:19px;color:var(--maroon);font-style:italic;margin-top:4px}
+.divider{display:flex;align-items:center;gap:10px;color:var(--maroon);margin:26px auto;max-width:320px;font-size:13px}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--maroon)}
+.count{display:flex;justify-content:center;gap:clamp(14px,5vw,30px);margin:22px 0 6px}
+.count div{min-width:58px}
+.count b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(34px,9vw,48px);line-height:1.1;color:var(--maroon)}
+.count small{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
+.btn{display:inline-block;font-family:var(--sans);letter-spacing:.2em;text-transform:uppercase;font-size:13px;
+  border:1px solid var(--maroon);background:var(--maroon);color:var(--cream);padding:14px 26px;margin:6px;cursor:pointer;
+  text-decoration:none;transition:background .2s,color .2s}
+.btn:hover,.btn:focus-visible{background:var(--cream);color:var(--maroon)}
+.btn.ghost{background:transparent;color:var(--maroon)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--maroon);color:var(--cream)}
+:focus-visible{outline:2px solid var(--maroon);outline-offset:3px}
+h2{font-family:var(--serif);font-weight:300;font-size:clamp(30px,8vw,44px);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.small{font-family:var(--sans);letter-spacing:.14em;font-size:14px;line-height:2}
+.big-names{font-size:clamp(30px,8vw,48px);letter-spacing:.14em;font-weight:300;margin:8px 0}
+.big-names i{font-size:.5em;letter-spacing:.1em;color:var(--maroon)}
+.lede{margin:0 auto;max-width:520px}
+.tabs{display:flex;justify-content:center;gap:8px;margin:22px 0 10px;flex-wrap:wrap}
+.tab{font-family:var(--sans);letter-spacing:.18em;font-size:13px;padding:11px 22px;border:1px solid var(--maroon);
+  background:transparent;color:var(--maroon);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--maroon);color:var(--cream)}
+.day-title{font-size:clamp(26px,7vw,36px);font-weight:300;letter-spacing:.12em;margin:18px 0 4px}
+.ev{padding:22px 0;border-bottom:1px solid var(--rose)}
+.ev:last-child{border-bottom:0}
+.ev h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,6.5vw,32px);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.time{font-family:var(--sans);letter-spacing:.2em;color:var(--maroon);font-size:15px;margin:2px 0 4px}
+.venue{font-size:18px;font-style:italic;max-width:440px;margin:0 auto}
+.links{margin-top:12px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.links a{font-family:var(--sans);letter-spacing:.14em;font-size:12px;color:var(--maroon);text-decoration:none;border-bottom:1px solid var(--maroon);padding-bottom:2px}
+.links a:hover{color:var(--ink);border-color:var(--ink)}
+form{text-align:left;max-width:460px;margin:26px auto 0}
+label,legend{display:block;font-family:var(--sans);letter-spacing:.14em;font-size:13px;margin:18px 0 6px;color:var(--maroon);padding:0}
+fieldset{border:0;margin:0;padding:0}
+input[type=text],select,textarea{width:100%;font:inherit;font-size:18px;padding:11px 12px;border:1px solid var(--maroon);background:var(--cream);color:var(--ink);border-radius:0}
+textarea{min-height:90px;resize:vertical}
+.choice{display:flex;gap:10px;flex-wrap:wrap}
+.choice label{margin:0;flex:1 1 180px;border:1px solid var(--maroon);padding:12px 14px;cursor:pointer;color:var(--ink);letter-spacing:.06em;font-size:14px;text-align:center}
+.choice input{position:absolute;opacity:0;pointer-events:none}
+.choice input:checked+span{color:var(--cream)}
+.choice label:has(input:checked){background:var(--maroon);color:var(--cream)}
+.choice label:has(input:focus-visible){outline:2px solid var(--maroon);outline-offset:3px}
+.actions{text-align:center;margin-top:26px}
+.note{font-size:16px;color:#6b5d5d;margin-top:14px;text-align:center}
+.err{color:#9b2c2c;font-size:16px;text-align:center;min-height:1.4em;margin-top:10px}
+.toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:var(--cream);
+  font-family:var(--sans);font-size:13px;letter-spacing:.1em;padding:12px 20px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.hidden{display:none}
+.opened .gate{display:none}
+.invite{display:none}
+.opened .invite{display:block;animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.opened .invite{animation:none}.btn,.toast{transition:none}}
+@media (max-width:480px){.card{padding:48px 20px}}
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <div class="arch">
-    <svg class="lotus" viewBox="0 0 60 40" fill="none" stroke="#C39A4B" stroke-width="1.4" aria-hidden="true">
-      <path d="M30 6c-5 6-5 15 0 22 5-7 5-16 0-22Z"/>
-      <path d="M30 28C22 26 15 20 13 11c8 1 14 6 17 17Z"/>
-      <path d="M30 28c8-2 15-8 17-17-8 1-14 6-17 17Z"/>
-      <path d="M30 28C19 29 9 25 4 18c9-2 19 0 26 10Z"/>
-      <path d="M30 28c11 1 21-3 26-10-9-2-19 0-26 10Z"/>
-      <path d="M12 34h36" stroke-linecap="round"/>
+<main id="top">
+  <!-- Cover: matches page 1 of the PDF -->
+  <section class="card hero" aria-label="Cover">
+    <svg width="64" height="34" viewBox="0 0 64 34" aria-hidden="true" fill="none" stroke="#7f4343" stroke-width="1.2">
+      <path d="M2 17h22M40 17h22"/><path d="M32 3l5 14-5 14-5-14z" fill="#7f4343"/><circle cx="32" cy="17" r="2" fill="#fffdf9" stroke="none"/>
     </svg>
-    <p class="kicker">Save the date</p>
-    <h1>Shruti<span class="amp">&amp;</span>Arpit</h1>
-    <div class="rule" aria-hidden="true">
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="#C39A4B"><path d="M7 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg>
-    </div>
-    <p class="date">12 · 03 · 2027</p>
-    <p class="day">Friday</p>
-    <p class="place">Regenta<small>Chakkar, Shimla</small></p>
-    <p class="tail">Formal invitation to follow</p>
-  </div>
-</header>
+    <p class="shloka" lang="sa">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
+    <h1 class="names">ARPIT<span>&amp;</span>SHRUTI</h1>
+    <p class="word spaced">Wedding</p>
+    <p class="date-box">12.03.2027</p>
+    <p class="sub">Friday · Shimla</p>
 
-<section class="count" aria-live="polite">
-  <div class="n" id="days">–</div>
-  <div class="l" id="daysLabel">days to go</div>
-</section>
-
-<main class="paper">
-  <div class="wrap">
-    <h2>Celebrate with us</h2>
-    <p class="lead">We are getting married in the hills, and it would mean the world to have you there. Please let us know if you can make it.</p>
-
-    <div class="actions">
-      <a class="btn primary" href="#rsvp">RSVP</a>
-      <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Shruti%20%26%20Arpit%27s%20Wedding&dates=20270311/20270312&location=The%20Grand%20Madhushala%20Hotel%2C%20Panthghati%2C%20Shimla&details=Save%20the%20date.%20Formal%20invitation%20to%20follow.">Add to calendar</a>
-      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Grand+Madhushala+Hotel+Panthghati+Shimla">View location</a>
+    <div class="count" id="count" role="timer" aria-label="Countdown to the wedding">
+      <div><b id="cd">–</b><small>Days</small></div>
+      <div><b id="ch">–</b><small>Hours</small></div>
+      <div><b id="cm">–</b><small>Mins</small></div>
+      <div><b id="cs">–</b><small>Secs</small></div>
     </div>
 
-    <div class="divider" aria-hidden="true">
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="#C39A4B"><path d="M7 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg>
-    </div>
+    <p class="gate"><button class="btn" id="open" type="button">Open the invitation</button></p>
+    <p class="invite"><a class="btn" href="#families">Read the invitation</a></p>
+  </section>
 
-    <section id="rsvp" aria-labelledby="rsvpTitle">
-      <h2 id="rsvpTitle">RSVP</h2>
-      <p class="lead">Fill this in and send it to us on WhatsApp.</p>
+  <div class="invite">
+    <!-- Families: matches page 2 -->
+    <section class="card" id="families" aria-label="Invitation">
+      <p class="small">With the heavenly blessings of grandparents<br>Late Smt. Jawani Devi &amp; Late Sh. Rai Mal</p>
+      <p class="small" style="margin-top:6px">&amp;<br>Divine benediction of Mahasu Maharaj and<br>Shedkuliya Maharaj</p>
+      <div class="divider">◆</div>
+      <p class="small">Smt. Sheela Chauhan &amp; Sh. Harish Chand Chauhan<br>request the honour of your presence &amp; blessings at the</p>
+      <h2 style="margin-top:26px">Wedding of their son</h2>
+      <p class="names big-names">ARPIT <i>with</i> SHRUTI</p>
+      <p class="small">(D/o Smt. Ritu Bhatnagar and Sh. Anuj Bhatnagar<br>R/o Malyana, Shimla)</p>
+      <div class="divider">◆</div>
+      <p class="spaced" style="font-size:14px">On</p>
+      <p class="day-title">March 12th, 2027</p>
+      <p style="margin-top:22px"><a class="btn" href="#events">See the events</a></p>
+    </section>
 
-      <form id="rsvpForm" novalidate>
-        <div>
-          <label for="name">Your name</label>
-          <input type="text" id="name" name="name" autocomplete="name" required>
-        </div>
+    <!-- Events: matches page 3, now tappable -->
+    <section class="card" id="events" aria-label="Events">
+      <h2>Wedding</h2>
+      <p class="lede">Two days of celebration. Choose a day to see the plan, open the venue in Maps or add it to your calendar.</p>
+      <div class="tabs" role="tablist" aria-label="Choose a day">
+        <button class="tab" role="tab" id="t11" aria-selected="false" aria-controls="list" data-day="11">11 March</button>
+        <button class="tab" role="tab" id="t12" aria-selected="true" aria-controls="list" data-day="12">12 March</button>
+      </div>
+      <div id="list" role="tabpanel" aria-live="polite"></div>
+    </section>
 
+    <!-- RSVP -->
+    <section class="card" id="rsvp" aria-label="RSVP">
+      <h2>RSVP</h2>
+      <p class="lede">Let us know if you can join us. Your reply opens in WhatsApp, ready to send.</p>
+      <form id="form" novalidate>
+        <label for="name">Your name</label>
+        <input type="text" id="name" autocomplete="name">
         <fieldset>
           <legend>Will you join us?</legend>
-          <div class="choices">
-            <label class="choice"><input type="radio" name="attend" value="yes"><span>Yes, we'll be there</span></label>
-            <label class="choice"><input type="radio" name="attend" value="no"><span>Sorry, we can't make it</span></label>
+          <div class="choice">
+            <label><input type="radio" name="att" value="yes"><span>Yes, we'll be there</span></label>
+            <label><input type="radio" name="att" value="no"><span>Sorry, we can't make it</span></label>
           </div>
         </fieldset>
-
-        <div id="guestsBox">
+        <div id="guestWrap">
           <label for="guests">Number of guests (including you)</label>
-          <input type="number" id="guests" name="guests" min="1" max="20" value="1" inputmode="numeric">
+          <select id="guests"></select>
         </div>
-
-        <div>
-          <label for="msg">A message for the couple (optional)</label>
-          <textarea id="msg" name="msg"></textarea>
+        <label for="msg">A message for the couple (optional)</label>
+        <textarea id="msg"></textarea>
+        <p class="err" id="err" role="alert"></p>
+        <div class="actions">
+          <button class="btn" type="submit">Send RSVP on WhatsApp</button>
+          <button class="btn ghost" type="button" id="copy">Copy message instead</button>
         </div>
-
-        <div class="send">
-          <button type="submit" class="btn primary">Send RSVP on WhatsApp</button>
-          <button type="button" class="btn" id="copyBtn">Copy message instead</button>
-          <p class="status" id="status" role="status"></p>
-          <p class="note">WhatsApp opens with your reply ready to send. Nothing is stored on this page.</p>
-        </div>
+        <p class="note">Nothing is stored on this page.</p>
       </form>
+    </section>
+
+    <section class="card" aria-label="Closing" style="padding:40px 20px">
+      <p class="spaced" style="font-size:14px">With love, Arpit &amp; Shruti</p>
+      <p class="sub">12 March 2027 · Shimla</p>
+      <p style="margin-top:14px"><a class="links" style="display:inline" href="#top"><a href="#top" style="font-family:var(--sans);letter-spacing:.14em;font-size:12px;color:var(--maroon)">Back to top</a></a></p>
     </section>
   </div>
 </main>
-
-<footer>
-  <p>With love, Shruti &amp; Arpit</p>
-  <small>12 MARCH 2027 · SHIMLA</small>
-</footer>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
-  // Number that receives RSVPs: country code + number, no "+" or spaces (e.g. "919876543210").
-  // If empty, WhatsApp lets the guest pick who to send it to.
-  var RSVP_PHONE = "";
+// ---- Edit these two lines if needed ----
+const WHATSAPP_NUMBER = "919318440258";   // e.g. "919876543210" (country code + number, no + or spaces). Leave empty to let guests pick the contact.
+const WEDDING = new Date("2027-03-12T18:00:00+05:30");
+// ----------------------------------------
 
-  (function () {
-    var target = new Date("2027-03-12T00:00:00+05:30").getTime();
-    var diff = Math.ceil((target - Date.now()) / 86400000);
-    var n = document.getElementById("days"), l = document.getElementById("daysLabel");
-    if (diff > 1) { n.textContent = diff; l.textContent = "days to go"; }
-    else if (diff === 1) { n.textContent = "1"; l.textContent = "day to go"; }
-    else if (diff === 0) { n.textContent = "Today"; l.textContent = "we are getting married"; }
-    else { n.textContent = "Thank you"; l.textContent = "for celebrating with us"; }
-  })();
+const GM = {n:"Hotel Grand Madhushala, Panthaghati, Shimla", q:"The Grand Madhushala Hotel Panthaghati Shimla"};
+const RG = {n:"Hotel Regenta, Chakkar, Shimla", q:"Regenta Hilltop Chakkar Shimla"};
+const EVENTS = [
+  {day:"11", title:"Mehendi",  time:"3:00 PM",            venue:GM, s:"20270311T150000", e:"20270311T170000"},
+  {day:"12", title:"Haldi",    time:"9:00 AM – 10:00 AM", venue:GM, s:"20270312T090000", e:"20270312T100000"},
+  {day:"12", title:"Lunch",    time:"1:00 PM – 2:00 PM",  venue:GM, s:"20270312T130000", e:"20270312T140000"},
+  {day:"12", title:"Departure of Baraat", time:"6:00 PM", venue:GM, from:true, s:"20270312T180000", e:"20270312T190000"},
+  {day:"12", title:"Assembly of Baraat", time:"At Hotel Regenta", venue:RG},
+  {day:"12", title:"Dinner",   time:"8:00 PM onwards",    venue:{n:"Regenta Hilltop, Chakkar, Shimla", q:RG.q}, s:"20270312T200000", e:"20270312T230000"}
+];
+const $ = id => document.getElementById(id);
+const enc = encodeURIComponent;
 
-  var form = document.getElementById("rsvpForm");
-  var statusEl = document.getElementById("status");
-  var guestsBox = document.getElementById("guestsBox");
+// Open the invitation
+$("open").addEventListener("click", () => {
+  document.body.classList.add("opened");
+  setTimeout(() => $("families").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"}), 60);
+});
 
-  form.addEventListener("change", function () {
-    var a = form.querySelector('input[name="attend"]:checked');
-    guestsBox.style.display = (a && a.value === "no") ? "none" : "";
-  });
+// Countdown
+function tick(){
+  let d = WEDDING - new Date();
+  if (d <= 0){ $("count").innerHTML = '<p class="sub">Today is the day.</p>'; return; }
+  const s = Math.floor(d/1000);
+  $("cd").textContent = Math.floor(s/86400);
+  $("ch").textContent = String(Math.floor(s%86400/3600)).padStart(2,"0");
+  $("cm").textContent = String(Math.floor(s%3600/60)).padStart(2,"0");
+  $("cs").textContent = String(s%60).padStart(2,"0");
+}
+tick(); setInterval(tick, 1000);
 
-  function buildMessage() {
-    var name = form.name.value.trim();
-    var a = form.querySelector('input[name="attend"]:checked');
-    if (!name) { return { error: "Please enter your name." }; }
-    if (!a) { return { error: "Please choose whether you can join us." }; }
-    var lines = ["RSVP: Shruti & Arpit's wedding, 12 March 2027, Regenta, Chakkar, Shimla", "", "Name: " + name];
-    if (a.value === "yes") {
-      lines.push("Attending: Yes");
-      lines.push("Guests: " + (form.guests.value || "1"));
-    } else {
-      lines.push("Attending: Sorry, unable to make it");
-    }
-    var m = form.msg.value.trim();
-    if (m) { lines.push("", "Message: " + m); }
-    return { text: lines.join("\n") };
-  }
+// Events with day tabs
+function render(day){
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", t.dataset.day === day));
+  const title = day === "11" ? "March 11th, 2027" : "March 12th, 2027";
+  $("list").setAttribute("aria-labelledby", "t" + day);
+  $("list").innerHTML = '<p class="day-title">' + title + '</p>' + EVENTS.filter(x => x.day === day).map(x => {
+    const map = "https://www.google.com/maps/search/?api=1&query=" + enc(x.venue.q);
+    const cal = x.s ? "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + enc(x.title + " · Arpit & Shruti") +
+      "&dates=" + x.s + "/" + x.e + "&ctz=Asia/Kolkata&location=" + enc(x.venue.n) + "&details=" + enc("Arpit & Shruti's wedding celebrations") : "";
+    return '<div class="ev"><h3>' + x.title + '</h3><p class="time">' + x.time + '</p><p class="venue">' +
+      (x.from ? "From " : (x.title === "Assembly of Baraat" ? "" : "Venue: ")) + x.venue.n + '</p><div class="links">' +
+      '<a href="' + map + '" target="_blank" rel="noopener">View location</a>' +
+      (cal ? '<a href="' + cal + '" target="_blank" rel="noopener">Add to calendar</a>' : "") + '</div></div>';
+  }).join("");
+}
+document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => render(t.dataset.day)));
+render("12");
 
-  function show(msg, isErr) {
-    statusEl.textContent = msg;
-    statusEl.className = "status" + (isErr ? " err" : "");
-  }
-
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var r = buildMessage();
-    if (r.error) { show(r.error, true); return; }
-    var base = RSVP_PHONE ? "https://wa.me/" + RSVP_PHONE : "https://wa.me/";
-    window.open(base + "?text=" + encodeURIComponent(r.text), "_blank", "noopener");
-    show("Opening WhatsApp. Thank you!", false);
-  });
-
-  document.getElementById("copyBtn").addEventListener("click", function () {
-    var r = buildMessage();
-    if (r.error) { show(r.error, true); return; }
-    function fallback() {
-      var t = document.createElement("textarea");
-      t.value = r.text; t.style.position = "fixed"; t.style.opacity = "0";
-      document.body.appendChild(t); t.select();
-      try { document.execCommand("copy"); show("Message copied. Paste it to us in any chat.", false); }
-      catch (err) { show("Could not copy. Please reply to us directly.", true); }
-      document.body.removeChild(t);
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(r.text).then(function () {
-        show("Message copied. Paste it to us in any chat.", false);
-      }, fallback);
-    } else { fallback(); }
-  });
+// RSVP
+for (let i = 1; i <= 10; i++) $("guests").insertAdjacentHTML("beforeend", '<option value="' + i + '">' + i + '</option>');
+const att = () => (document.querySelector('input[name=att]:checked') || {}).value;
+document.querySelectorAll('input[name=att]').forEach(r => r.addEventListener("change", () => { $("guestWrap").classList.toggle("hidden", att() === "no"); }));
+function buildMessage(){
+  const name = $("name").value.trim();
+  if (!name){ $("err").textContent = "Please enter your name."; $("name").focus(); return null; }
+  if (!att()){ $("err").textContent = "Please choose whether you can join us."; return null; }
+  $("err").textContent = "";
+  const m = $("msg").value.trim();
+  let t = "Hi Arpit & Shruti, this is " + name + ". ";
+  t += att() === "yes" ? "We'll be there on 12 March 2027 in Shimla! Guests: " + $("guests").value + "." : "Sorry, we can't make it to your wedding on 12 March 2027.";
+  if (m) t += "\n\n" + m;
+  return t;
+}
+function toast(s){ const t = $("toast"); t.textContent = s; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 2200); }
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const t = buildMessage(); if (!t) return;
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + enc(t), "_blank", "noopener");
+});
+$("copy").addEventListener("click", async () => {
+  const t = buildMessage(); if (!t) return;
+  try { await navigator.clipboard.writeText(t); toast("Message copied"); }
+  catch(_){ const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); try{document.execCommand("copy"); toast("Message copied");}catch(__){ toast("Could not copy"); } a.remove(); }
+});
 </script>
 </body>
 </html>

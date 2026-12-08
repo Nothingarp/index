@@ -285,14 +285,14 @@ $("copy").addEventListener("click", async () => {
     return {
       x: rnd(-20, W+20),                       // anywhere across the full width
       y: initial ? rnd(-20, H) : rnd(-H*.6, -20), // start spread over the whole screen, then re-enter at random heights above
-      s: rnd(7, 16),                           // petal size
-      vy: rnd(.30, .1),                        // fall speed (lower = slower)
+      s: rnd(7, 14),                           // petal size
+      vy: rnd(.60, .2),                        // fall speed (lower = slower)
       sw: rnd(0, 6.28), sv: rnd(.004, .012),   // sway phase and sway speed
       sa: rnd(.2, .7),                         // sway width
       dx: rnd(-.12, .12),                      // slow sideways drift
       r: rnd(0, 6.28), vr: rnd(-.012, .012),   // spin
       flip: rnd(0, 6.28), vf: rnd(.008, .022), // 3D tumble
-      a: rnd(.6, .9),                          // transparency
+      a: rnd(.4, .7),                          // transparency
       p: PAIRS[Math.floor(Math.random()*PAIRS.length)]
     };
   }

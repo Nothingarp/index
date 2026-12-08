@@ -280,13 +280,13 @@ $("copy").addEventListener("click", async () => {
   }
   size(); addEventListener("resize", size);
   const rnd = (a,b) => a + Math.random()*(b-a);
-  const COUNT = W < 600 ? 16 : 28;
+  const COUNT = W < 600 ? 24 : 48;
   function make(initial){
     return {
       x: rnd(-20, W+20),                       // anywhere across the full width
       y: initial ? rnd(-20, H) : rnd(-H*.6, -20), // start spread over the whole screen, then re-enter at random heights above
       s: rnd(7, 16),                           // petal size
-      vy: rnd(.15, .5),                        // fall speed (lower = slower)
+      vy: rnd(.30, .1),                        // fall speed (lower = slower)
       sw: rnd(0, 6.28), sv: rnd(.004, .012),   // sway phase and sway speed
       sa: rnd(.2, .7),                         // sway width
       dx: rnd(-.12, .12),                      // slow sideways drift

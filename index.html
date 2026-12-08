@@ -89,9 +89,11 @@ textarea{min-height:90px;resize:vertical}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.opened .invite{animation:none}.btn,.toast{transition:none}}
 @media (max-width:480px){.card{padding:48px 20px}}
+#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
 </style>
 </head>
 <body>
+<canvas id="petals" aria-hidden="true"></canvas>
 
 <main id="top">
   <!-- Cover: matches page 1 of the PDF -->
@@ -263,6 +265,63 @@ $("copy").addEventListener("click", async () => {
   try { await navigator.clipboard.writeText(t); toast("Message copied"); }
   catch(_){ const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); try{document.execCommand("copy"); toast("Message copied");}catch(__){ toast("Could not copy"); } a.remove(); }
 });
+// Falling petals (slow, random, whole screen)
+(function(){
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  const c = document.getElementById("petals"), x = c.getContext("2d");
+  // Each petal blends two shades: [top colour, bottom colour]
+  const PAIRS = [["#e7b8b4","#b86b6b"], ["#d99a9a","#8f4a4a"], ["#f0cfc9","#c98482"]];
+  let W, H, dpr;
+  function size(){
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    W = innerWidth; H = innerHeight;
+    c.width = W*dpr; c.height = H*dpr;
+    x.setTransform(dpr,0,0,dpr,0,0);
+  }
+  size(); addEventListener("resize", size);
+  const rnd = (a,b) => a + Math.random()*(b-a);
+  const COUNT = W < 600 ? 16 : 28;
+  function make(initial){
+    return {
+      x: rnd(-20, W+20),                       // anywhere across the full width
+      y: initial ? rnd(-20, H) : rnd(-H*.6, -20), // start spread over the whole screen, then re-enter at random heights above
+      s: rnd(7, 16),                           // petal size
+      vy: rnd(.15, .5),                        // fall speed (lower = slower)
+      sw: rnd(0, 6.28), sv: rnd(.004, .012),   // sway phase and sway speed
+      sa: rnd(.2, .7),                         // sway width
+      dx: rnd(-.12, .12),                      // slow sideways drift
+      r: rnd(0, 6.28), vr: rnd(-.012, .012),   // spin
+      flip: rnd(0, 6.28), vf: rnd(.008, .022), // 3D tumble
+      a: rnd(.6, .9),                          // transparency
+      p: PAIRS[Math.floor(Math.random()*PAIRS.length)]
+    };
+  }
+  const petals = Array.from({length: COUNT}, () => make(true));
+  function draw(p){
+    x.save();
+    x.translate(p.x, p.y); x.rotate(p.r);
+    x.scale(1, Math.abs(Math.cos(p.flip))*.7 + .3);
+    const g = x.createLinearGradient(0,-p.s,0,p.s);
+    g.addColorStop(0, p.p[0]); g.addColorStop(1, p.p[1]);
+    x.fillStyle = g; x.globalAlpha = p.a;
+    x.beginPath();
+    x.moveTo(0,-p.s);
+    x.bezierCurveTo(p.s*.9,-p.s*.5, p.s*.7,p.s*.7, 0,p.s);
+    x.bezierCurveTo(-p.s*.7,p.s*.7, -p.s*.9,-p.s*.5, 0,-p.s);
+    x.fill(); x.restore();
+  }
+  (function loop(){
+    x.clearRect(0,0,W,H);
+    for (const p of petals){
+      p.y += p.vy; p.sw += p.sv;
+      p.x += Math.sin(p.sw)*p.sa*.5 + p.dx;
+      p.r += p.vr; p.flip += p.vf;
+      if (p.y > H + 20 || p.x < -40 || p.x > W + 40) Object.assign(p, make(false));
+      draw(p);
+    }
+    requestAnimationFrame(loop);
+  })();
+})();
 </script>
 </body>
 </html>
